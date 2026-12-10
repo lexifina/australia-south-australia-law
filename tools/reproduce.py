@@ -324,7 +324,7 @@ the `current` file of an Act when a new version is published, so files retrieved
 
 ## AI disclosure
 
-The RTF reader, builder and checks were written by an AI coding agent (Claude, model claude-opus-5-5) for
+The RTF reader, builder and checks were written by an AI coding agent for
 Lexifina. No model reads or writes legal text at build time: every word comes from the RTF files.
 """)
     for name, data in publish_gate(files).items():
